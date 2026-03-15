@@ -13,15 +13,16 @@ A full-stack link shortener web application built with Next.js (App Router), Typ
 ## Non-Negotiable Rules
 
 1. **App Router only.** All routes live under `app/`. Never create a `pages/` directory.
-2. **Server Components by default.** Only add `"use client"` when browser APIs or React hooks are required.
-3. **No `any`.** Use `unknown` and narrow the type if truly unknown.
-4. **Tailwind for all styles.** No CSS modules, styled-components, or inline `style` props for layout/theming.
-5. **`cn()` for all dynamic class names.** Import from `@/lib/utils`.
-6. **Path aliases over deep relative imports.** Use `@/` aliases defined in `tsconfig.json`.
-7. **Drizzle ORM for all database access.** No raw SQL strings; no other ORM or query builder.
-8. **Clerk for all authentication.** No custom auth logic, sessions, or password handling.
-9. **Never commit secrets.** Environment variables go in `.env.local` only.
-10. **Run `npm run lint` before finalizing any change.** Fix all ESLint errors.
+2. **Never use `middleware.ts`.** `middleware.ts` is deprecated in Next.js 16 (the version used in this project). Use `proxy.ts` instead for all middleware/proxy logic.
+3. **Server Components by default.** Only add `"use client"` when browser APIs or React hooks are required.
+4. **No `any`.** Use `unknown` and narrow the type if truly unknown.
+5. **Tailwind for all styles.** No CSS modules, styled-components, or inline `style` props for layout/theming.
+6. **`cn()` for all dynamic class names.** Import from `@/lib/utils`.
+7. **Path aliases over deep relative imports.** Use `@/` aliases defined in `tsconfig.json`.
+8. **Drizzle ORM for all database access.** No raw SQL strings; no other ORM or query builder.
+9. **Clerk for all authentication.** No custom auth logic, sessions, or password handling.
+10. **Never commit secrets.** Environment variables go in `.env.local` only.
+11. **Run `npm run lint` before finalizing any change.** Fix all ESLint errors.
 
 ---
 
